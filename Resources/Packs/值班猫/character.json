@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "值班猫",
+  "title": "文件收发员",
+  "tint": "C6F847",
+  "egg": "交接班",
+  "hello": "把文件拖给我，凑齐了一起带走。",
+  "files": "收到，先放在文件站。",
+  "focus": "这班我来守。你先专心忙。",
+  "prop": "信笺",
+  "energy": 0.55,
+  "portrait": "portrait.png"
+}
