@@ -1,4 +1,9 @@
 # 新艾利都值班室 · NewEridu
+[![Release](https://img.shields.io/github/v/release/yufan879-cell/NewEridu)](https://github.com/yufan879-cell/NewEridu/releases/latest) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![macOS](https://img.shields.io/badge/macOS-14%2B-lightgrey) ![Swift](https://img.shields.io/badge/Swift-5.9-orange) [![Downloads](https://img.shields.io/github/downloads/yufan879-cell/NewEridu/total)](https://github.com/yufan879-cell/NewEridu/releases)
+
+[下载 macOS 程序](https://github.com/yufan879-cell/NewEridu/releases/download/v0.24.0/NewEridu-0.24.0-macOS-arm64.zip) · [下载源码](https://github.com/yufan879-cell/NewEridu/releases/download/v0.24.0/NewEridu-0.24.0-source.zip) · [SHA-256 校验文件](https://github.com/yufan879-cell/NewEridu/releases/download/v0.24.0/SHA256SUMS.txt) · [发布说明](https://github.com/yufan879-cell/NewEridu/releases/tag/v0.24.0)
+
+> 素材包说明：本次仅发布程序、源码及校验文件，视觉和语音素材包未发布。素材包的公开分发需要官方授权；用户可以自己提取有权使用的素材并导入，请遵守权利人的相关条款。
 
 一只会帮你收文件的 Mac 桌宠。用 Swift、AppKit 和 SwiftUI 开发，灵感来自《绝区零》。
 
@@ -56,3 +61,14 @@ open "dist/新艾利都值班室社区版.app"
 ## 许可
 
 原创程序、随附值班猫及项目文档使用 [MIT 许可证](LICENSE)，署名 NewEridu Contributors。游戏名称、商标、角色及第三方素材归各自权利人所有，项目许可证不授予这些素材的使用或再分发权。请只导入可信且有权使用的内容。
+## 常见问题
+
+**不导入素材包能使用吗？** 可以使用随包提供的值班猫和桌面工具。视觉及语音素材需另行取得使用权。
+
+**应用打不开怎么办？** 预编译版本未经 Apple 公证；也可按照上面的步骤从源码构建。
+
+## 赞助
+
+如果你也喜欢新艾利都的伙伴，欢迎请开发者喝一杯咖啡。你的支持会成为我持续更新桌宠的动力！
+
+[爱发电赞助入口](https://afdian.com/a/wszzhylcfyyy)
